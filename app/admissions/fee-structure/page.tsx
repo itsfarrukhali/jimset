@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: "Fee Structure",
   description:
-    "Official fee structure for B.E Technology session 2025-2026 (1st semester), 2024-2025 (2nd semester), and 3rd semester (2nd year) at JIMSET Karachi.",
+    "Official fee structure for B.E Technology Batch 3 new admissions, session 2025-2026 (1st semester), 2024-2025 (2nd semester), and 3rd semester (2nd year) at JIMSET Karachi.",
   alternates: { canonical: "https://jimset.com/admissions/fee-structure" },
 };
 
@@ -73,7 +73,7 @@ export default function FeeStructurePage() {
               Fee Structure for 1ˢᵗ Semester Session 2025–2026
             </h2>
             <p className="text-gray-600 text-sm mt-1">
-              Summary of One-time Admission Fees, and special discount for Morning (MT) &amp; Evening (ET) Batches.
+              One-time admission fees and semester fee discounts for Mechanical and Electrical Technology.
             </p>
           </div>
 
@@ -84,10 +84,10 @@ export default function FeeStructurePage() {
                   <tr className="bg-primary-dark text-white text-left">
                     <th className="px-6 py-4 font-semibold">Fee Component</th>
                     <th className="px-6 py-4 text-right font-semibold w-48">
-                      Morning Batch (MT)
+                      Mechanical Technology
                     </th>
                     <th className="px-6 py-4 text-right font-semibold w-48">
-                      Evening Batch (ET)
+                      Electrical Technology
                     </th>
                   </tr>
                 </thead>
@@ -178,6 +178,60 @@ export default function FeeStructurePage() {
                     <td className="px-6 py-5 text-right text-lg text-gold font-extrabold">
                       {feeStructureSummary2025_2026.grandTotalETFormatted}
                     </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-6">
+          <div className="border-b pb-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-primary-dark font-heading">
+              Fee Structure for New Admissions (Batch 3)
+            </h2>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="bg-primary-dark text-white text-left">
+                    <th scope="col" className="px-6 py-4 font-semibold">Fee Component</th>
+                    <th scope="col" className="px-6 py-4 text-right font-semibold w-48">
+                      Mechanical Technology
+                    </th>
+                    <th scope="col" className="px-6 py-4 text-right font-semibold w-48">
+                      Electrical Technology
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  <tr className="bg-white">
+                    <th scope="row" className="px-6 py-4 text-left font-medium text-gray-900">
+                      Admission Fee (One Time)
+                    </th>
+                    <td className="px-6 py-4 text-right font-semibold text-gray-900">Rs. 42,000/=</td>
+                    <td className="px-6 py-4 text-right font-semibold text-gray-900">Rs. 42,000/=</td>
+                  </tr>
+                  <tr className="bg-surface/50">
+                    <th scope="row" className="px-6 py-4 text-left font-medium text-gray-900">
+                      Tuition Fee
+                    </th>
+                    <td className="px-6 py-4 text-right text-gray-700">Rs. 72,500/=</td>
+                    <td className="px-6 py-4 text-right text-gray-700">Rs. 65,500/=</td>
+                  </tr>
+                  <tr className="bg-slate-900 text-white font-bold border-t-2 border-slate-700">
+                    <th scope="row" className="px-6 py-5 text-left text-base">Total Payable</th>
+                    <td className="px-6 py-5 text-right text-lg text-gold font-extrabold">Rs. 114,500/=</td>
+                    <td className="px-6 py-5 text-right text-lg text-gold font-extrabold">Rs. 107,500/=</td>
+                  </tr>
+                  <tr className="bg-emerald-100/70 font-semibold text-emerald-950">
+                    <th scope="row" className="px-6 py-4 text-left">
+                      Total Payable for JPI Passouts (After Discount)
+                    </th>
+                    <td className="px-6 py-4 text-right font-bold">Rs. 109,250/=</td>
+                    <td className="px-6 py-4 text-right font-bold">Rs. 102,950/=</td>
                   </tr>
                 </tbody>
               </table>
