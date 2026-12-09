@@ -34,7 +34,7 @@ export default function FeeHighlight() {
           size="lg"
           className="h-12 px-7 text-base bg-gold text-primary-dark font-bold hover:bg-gold/90 shadow-lg rounded-md"
         >
-          <Link href="/admissions/fee-structure">View Fee Structure</Link>
+          <Link href="/admissions/fee-structure">Fee Enquiries</Link>
         </Button>
       </div>
     </section>

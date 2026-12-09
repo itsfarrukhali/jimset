@@ -135,14 +135,14 @@ export default function AdmissionsPage() {
         {/* Fee Highlight Callout */}
         <div className="bg-gradient-to-r from-primary-dark to-slate-900 text-white rounded-2xl p-8 shadow-lg text-center max-w-4xl mx-auto space-y-4">
           <h2 className="text-2xl md:text-3xl font-bold font-heading">
-            Fee Structure &amp; Installments
+            Fee Enquiries
           </h2>
           <p className="text-gray-300 text-sm max-w-2xl mx-auto">
-            Session 2025–2026 Morning (MT) &amp; Evening (ET) fee breakdowns, plus 2ⁿᵈ semester session 2024–2025 schedules. Easy monthly installment options are available.
+            Visit the JIMSET Admissions Department for current fee details, payment options, and any other fee enquiries.
           </p>
           <div>
             <Button asChild className="bg-gold text-primary-dark font-bold hover:bg-gold/90">
-              <Link href="/admissions/fee-structure">View Full Fee Structure</Link>
+              <Link href="/admissions/fee-structure">Plan Your Visit</Link>
             </Button>
           </div>
         </div>
